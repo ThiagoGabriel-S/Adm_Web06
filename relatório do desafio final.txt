@@ -1,0 +1,37 @@
+Características da versão RUIM:
+
+❌ Falta do atributo lang="pt-BR", possibilitando o leitor ler pronunciando em Inglês, não Português;
+❌ Título não descreve o conteúdo da página;
+❌ Baixo contraste nas cores;
+❌ Rolagem horizontal na versão mobile;
+❌ Ausência de elementos header, nav, main e footer;
+❌ Ausência de interação através teclado, não sendo possível navegar na página por ele;
+❌ Quebra de hierarquia: Começa com h4 invés de h1;
+❌ Linguagem complexa usando jargões técnicos;
+❌ Decoração usando nome de arquivo;
+❌ Ausência do alt, apenas mostrando "imagem";
+❌ iFrame sem título, largura não adaptável aos dispositivos móveis e ausência de legendas;
+❌ Validação inacessível devido a ausência do label;
+❌ Botão feito com div, tamanho pequeno e ausência de texto descritivo;
+❌ Link não informa seu objetivo;
+❌ Contraste ruim e ausência de rejeição como opção;
+❌ Ausência de mensagens de erro nos campos.
+
+Características da versão correta/adequada:
+
+✅ Presença do idioma principal declarado em lang="pt-BR";
+✅ Título original que descreve o conteúdo presente na página;
+✅ Contraste adequado nas cores;
+✅ Não há rolagens horizontais na versão mobile, permitindo que a navegação seja mais confortável;
+✅ Classe adequada para navegação;
+✅ Apresenta suporte à navegação com teclado;
+✅ Hierarquia correta com sequência lógica;
+✅ Linguagem adequada e acessível ao público-geral;
+✅ Imagem decorativa usando alt;
+✅ iFrame com título descritivo;
+✅ Formulário com labels, permitindo a validação;
+✅ Botão com tamanho adequado e texto descritivo;
+✅ Link descritivo;
+✅ Contraste ajustado e possibilidade de aceitar e recusar;
+✅ Mensagens de erro em determinados campos dependendo das ações do usuário.
+
